@@ -29,8 +29,11 @@ https://edu-solve-ai--noorulhudaa19.replit.app
 
 ## f. Screenshots
 1. Home Screen - Class and Subject Selection
-2. AI Explaining "Newton's Laws" 
-3. Clean UI with "Less pressure. More progress" tagline
+2. AI Explaining "Newton's Laws"
+  ![Home Screen](ss1.png)
+![AI Explaining Concept](ss2.png)
+![Result Screen](ss3.png)
+4. Clean UI with "Less pressure. More progress" tagline
 
 ## g. How to Run the Project
 1. Click the Live URL above
